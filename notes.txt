@@ -1,0 +1,32 @@
+Top 10 unique terms discovered: ['aa', 'aac', 'abandoning', 'zuluaga', 'abide', 'abigail', 'ablebodied', 'abn', 'abolition', 'abortion']
+--- Naive Bayes Results ---
+              precision    recall  f1-score   support
+
+    politics       1.00      1.00      1.00        59
+       sport       1.00      1.00      1.00        65
+
+    accuracy                           1.00       124
+   macro avg       1.00      1.00      1.00       124
+weighted avg       1.00      1.00      1.00       124
+
+
+--- SVM (Linear) Results ---
+              precision    recall  f1-score   support
+
+    politics       1.00      1.00      1.00        59
+       sport       1.00      1.00      1.00        65
+
+    accuracy                           1.00       124
+   macro avg       1.00      1.00      1.00       124
+weighted avg       1.00      1.00      1.00       124
+
+
+--- Logistic Regression Results ---
+              precision    recall  f1-score   support
+
+    politics       1.00      0.97      0.98        59
+       sport       0.97      1.00      0.98        65
+
+    accuracy                           0.98       124
+   macro avg       0.99      0.98      0.98       124
+weighted avg       0.98      0.98      0.98       124
